@@ -1,0 +1,26 @@
+[
+  {
+    "name": "vite",
+    "owner": "vitejs",
+    "description": "A fast frontend build tool with a smooth development workflow.",
+    "url": "https://github.com/vitejs/vite",
+    "language": "TypeScript",
+    "starredAt": "2025-02-14"
+  },
+  {
+    "name": "react",
+    "owner": "facebook",
+    "description": "A library for building user interfaces from reusable components.",
+    "url": "https://github.com/facebook/react",
+    "language": "JavaScript",
+    "starredAt": "2024-11-03"
+  },
+  {
+    "name": "astro",
+    "owner": "withastro",
+    "description": "A web framework for building content-focused websites.",
+    "url": "https://github.com/withastro/astro",
+    "language": "TypeScript",
+    "starredAt": "2024-07-22"
+  }
+]
